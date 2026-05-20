@@ -1,0 +1,42 @@
+.App {
+  padding-bottom: 40px;
+}
+
+.MenuBar {
+  background-color: var(--surface-color);
+  border-bottom: 1px solid var(--border-color);
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 30px;
+}
+
+.MenuBar a {
+  display: inline-block;
+  color: var(--text-secondary);
+  padding: 16px 12px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.MenuBar a:hover {
+  color: var(--primary-color);
+  border-bottom: 2px solid var(--border-color);
+}
+
+.MenuBar a:active,
+.MenuBar a:focus {
+  color: var(--primary-color);
+  border-bottom: 2px solid var(--primary-color);
+}
+
+.ButtonContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
